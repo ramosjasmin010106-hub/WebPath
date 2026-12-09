@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jasmin Ramos | Personal Profile</title>
+</head>
+<body>
+
+  <header>
+    <h1>Jasmin Ramos</h1>
+    <p>Bachelor of Science in Computer Science — BSCS 3-B</p>
+    <nav aria-label="Main Navigation">
+      <ul>
+        <li><a href="#about">About Me</a></li>
+        <li><a href="#schedule">Class Schedule</a></li>
+        <li><a href="#skills">Skills &amp; Interests</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="about">
+      <h2>About Me</h2>
+      <figure>
+        <img src="profile.jpg" alt="Portrait of Jasmin Ramos smiling in casual student attire" width="250" height="250">
+        <figcaption>Jasmin Ramos, third-year Computer Science student (BSCS 3-B).</figcaption>
+      </figure>
+      <p>Hello! I am Jasmin Ramos, currently a third-year student in BSCS 3-B. I enjoy solving algorithmic problems, building accessible web structures, and exploring database management systems.</p>
+    </section>
+
+    <section id="schedule">
+      <h2>Class Schedule</h2>
+      <table>
+        <caption>BSCS 3-B First Semester Class Schedule</caption>
+        <thead>
+          <tr>
+            <th scope="col">Day</th>
+            <th scope="col">Time</th>
+            <th scope="col">Course Code</th>
+            <th scope="col">Course Title</th>
+            <th scope="col">Room</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Monday</td>
+            <td>8:00 AM – 10:00 AM</td>
+            <td>CS 311</td>
+            <td>Web Systems and Technologies</td>
+            <td>Lab 2</td>
+          </tr>
+          <tr>
+            <td>Tuesday</td>
+            <td>10:00 AM – 12:00 PM</td>
+            <td>CS 312</td>
+            <td>Design and Analysis of Algorithms</td>
+            <td>Room 304</td>
+          </tr>
+          <tr>
+            <td>Wednesday</td>
+            <td>1:00 PM – 3:00 PM</td>
+            <td>CS 313</td>
+            <td>Database Management Systems 2</td>
+            <td>Lab 1</td>
+          </tr>
+          <tr>
+            <td>Thursday</td>
+            <td>9:00 AM – 11:00 AM</td>
+            <td>CS 314</td>
+            <td>Software Engineering 1</td>
+            <td>Room 306</td>
+          </tr>
+          <tr>
+            <td>Friday</td>
+            <td>2:00 PM – 4:00 PM</td>
+            <td>CS 315</td>
+            <td>Operating Systems</td>
+            <td>Lab 3</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="skills">
+      <h2>Skills &amp; Interests</h2>
+      <ul>
+        <li>Semantic HTML5 and Web Accessibility</li>
+        <li>Object-Oriented Programming (Java &amp; Python)</li>
+        <li>Relational Database Design (SQL)</li>
+        <li>Data Structures and Algorithms</li>
+      </ul>
+    </section>
+
+    <section id="contact">
+      <h2>Contact Me</h2>
+      <form action="#" method="post">
+        <p>
+          <label for="fullname">Full Name:</label><br>
+          <input type="text" id="fullname" name="fullname" required minlength="2" placeholder="Juan Dela Cruz">
+        </p>
+
+        <p>
+          <label for="email">Email Address:</label><br>
+          <input type="email" id="email" name="email" required placeholder="juan@example.com">
+        </p>
+
+        <p>
+          <label for="purpose">Reason for Contact:</label><br>
+          <select id="purpose" name="purpose" required>
+            <option value="">-- Please choose an option --</option>
+            <option value="project">Project Collaboration</option>
+            <option value="study">Study Group / Academic</option>
+            <option value="general">General Inquiry</option>
+          </select>
+        </p>
+
+        <fieldset>
+          <legend>Preferred Reply Method:</legend>
+          <input type="radio" id="reply-email" name="reply_method" value="email" required>
+          <label for="reply-email">Email</label><br>
+          <input type="radio" id="reply-chat" name="reply_method" value="chat">
+          <label for="reply-chat">Student Portal Message</label>
+        </fieldset>
+
+        <p>
+          <label for="message">Message:</label><br>
+          <textarea id="message" name="message" rows="5" cols="40" required minlength="10" placeholder="Write your message here..."></textarea>
+        </p>
+
+        <p>
+          <input type="checkbox" id="confirm" name="confirm" required>
+          <label for="confirm">I confirm that the details entered above are accurate.</label>
+        </p>
+
+        <p>
+          <button type="submit">Send Message</button>
+          <button type="reset">Clear Form</button>
+        </p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Jasmin Ramos — BSCS 3-B. All rights reserved.</p>
+    <p><a href="#top">Back to top</a></p>
+  </footer>
+
+</body>
+</html>
